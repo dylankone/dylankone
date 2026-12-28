@@ -8,6 +8,7 @@ M.S. in Information Systems Candidate (Expected July 2027) · [LinkedIn](https:/
 ### What I'm Building
 - **[workshop-homelab](https://github.com/dylankone/workshop-homelab):** Enterprise-style home infrastructure—dual-GPU local LLM/RAG (`Ollama` + `Open WebUI` + `SearXNG`), ARM64 VPN-isolated storage node, Omada dual-WAN failover telemetry, solar inverter monitoring, automated `rclone` SFTP backups, and upcoming Proxmox VE isolated VM sandboxes.
 - **[roadpilot-us](https://github.com/dylankone/roadpilot-us):** Android & Android Auto Kotlin/Jetpack Compose road-trip copilot featuring a Gemini AI voice copilot with offline fallback, live weather/radar, crosswind & drive-timer alerts, and phone/tablet product flavors.
+- **[mx-tray](https://github.com/dylankone/mx-tray):** Zero-bloat native C# Windows tray & CLI utility communicating over HID++ 2.0 (Logi Bolt) with Logitech MX Master 4 + MX Keys—supporting Gaming/Workstation profiles, DPI/SmartShift/Fn-lock toggles, and 15 custom haptic waveforms.
 
 ### Core Stack
 - **Infrastructure & Virtualization:** Linux (Ubuntu / Armbian), Proxmox VE, Docker / Compose, Active Directory, Microsoft Intune, SCCM
